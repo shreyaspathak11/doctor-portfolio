@@ -1,0 +1,145 @@
+/* src/pages/CaseStudy.css */
+.case-study-page {
+  padding-top: 140px;
+  padding-bottom: 100px;
+  background-color: var(--surface);
+}
+
+.case-not-found {
+  padding-top: 200px;
+  text-align: center;
+  min-height: 60vh;
+}
+
+.mt-4 {
+  margin-top: 2rem;
+}
+
+.case-study-header {
+  max-width: 1000px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--secondary);
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.case-meta {
+  display: block;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.875rem;
+  margin-bottom: 16px;
+}
+
+.case-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--primary);
+  letter-spacing: -0.02em;
+}
+
+.case-image-container {
+  margin-bottom: 80px;
+}
+
+.case-main-img {
+  width: 100%;
+  height: auto;
+  min-height: 400px;
+  max-height: 650px;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.case-content-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.case-content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 80px;
+}
+
+.case-section {
+  margin-bottom: 48px;
+}
+
+.section-heading {
+  font-size: 1.75rem;
+  color: var(--primary);
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+
+.section-text {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: var(--text-muted);
+}
+
+.case-sidebar {
+  position: sticky;
+  top: 120px;
+  align-self: start;
+}
+
+.sidebar-card {
+  background-color: var(--background);
+  padding: 32px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+}
+
+.sidebar-card h4 {
+  font-size: 1.25rem;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.more-studies-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.other-study-link {
+  color: var(--primary);
+  font-weight: 500;
+  line-height: 1.5;
+  transition: color 0.2s;
+  display: block;
+}
+
+.other-study-link:hover {
+  color: var(--secondary);
+}
+
+@media (max-width: 992px) {
+  .case-content-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  
+  .case-title {
+    font-size: 2.5rem;
+  }
+}
