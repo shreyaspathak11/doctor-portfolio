@@ -9,8 +9,7 @@ const Footer = () => {
         <div className="footer-top">
           <div className="footer-brand">
             <a href="#" className="brand footer-logo">
-              <HeartPulse size={28} className="brand-icon" />
-              <span>DoctorPro</span>
+              <span>Doctor Portfolio</span>
             </a>
             <p className="footer-description">
               Providing exceptional, personalized medical care to help you live a healthier, happier life.
@@ -56,14 +55,13 @@ const Footer = () => {
               <span>+1 (555) 123-4567</span>
             </div>
             <div className="contact-item">
-              <Mail size={20} className="contact-icon" />
-              <span>hello@doctorpro.com</span>
+              <span>hello@doctorportfolio.com</span>
             </div>
           </div>
         </div>
 
         <div className="footer-bottom">
-          <p>&copy; {new Date().getFullYear()} DoctorPro. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Doctor Portfolio. All rights reserved.</p>
           <div className="footer-legal">
             <a href="#">Privacy Policy</a>
             <a href="#">Terms of Service</a>
