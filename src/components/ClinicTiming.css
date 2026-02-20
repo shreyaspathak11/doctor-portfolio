@@ -1,0 +1,131 @@
+/* src/components/ClinicTiming.css */
+.timing-section {
+  padding-bottom: 100px;
+}
+
+.timing-container {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  background-color: var(--primary);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.timing-content {
+  padding: 64px;
+  color: white;
+  background: url('https://images.unsplash.com/photo-1538108149393-fbbd81895907?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80') center/cover;
+  position: relative;
+  z-index: 1;
+}
+
+.timing-content::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(16, 42, 67, 0.92);
+  z-index: -1;
+}
+
+.timing-title {
+  color: white;
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+}
+
+.timing-description {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.125rem;
+  margin-bottom: 40px;
+  max-width: 400px;
+}
+
+.timing-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.timing-list li {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  font-weight: 500;
+  font-size: 1.125rem;
+}
+
+.timing-list li:last-child {
+  border-bottom: none;
+}
+
+.time {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+}
+
+.time.closed {
+  color: #ef4444;
+}
+
+.timing-cta-box {
+  background-color: var(--secondary-light);
+  padding: 64px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.cta-icon-wrapper {
+  width: 64px;
+  height: 64px;
+  background-color: var(--secondary);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.timing-cta-box h3 {
+  font-size: 1.75rem;
+  margin-bottom: 16px;
+  color: var(--text-main);
+}
+
+.timing-cta-box p {
+  color: var(--text-muted);
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+.contact-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--primary);
+  font-weight: 600;
+  font-family: 'Outfit', sans-serif;
+  align-self: center;
+  margin-top: 8px;
+}
+
+@media (max-width: 900px) {
+  .timing-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .timing-content {
+    padding: 40px 24px;
+  }
+  
+  .timing-cta-box {
+    padding: 40px 24px;
+  }
+}

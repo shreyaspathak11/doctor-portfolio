@@ -1,0 +1,130 @@
+/* src/components/Testimonials.css */
+.bg-white {
+  background-color: #ffffff;
+}
+
+.success-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.success-title {
+  font-size: 3rem;
+  font-weight: 600;
+  color: #0b1528;
+  font-family: 'Inter', sans-serif;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.success-btn {
+  border: 1px solid #102a43;
+  color: #102a43;
+  border-radius: 100px;
+  padding: 12px 28px;
+  font-weight: 600;
+  background-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.success-btn:hover {
+  background-color: #f1f5f9;
+}
+
+.success-slider {
+  width: 100%;
+  overflow-x: auto;
+  padding-bottom: 24px; /* Space for scrollbar if visible */
+  scrollbar-width: none; /* Firefox */
+}
+
+.success-slider::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
+
+.success-track {
+  display: flex;
+  gap: 32px;
+  width: max-content;
+}
+
+.success-card {
+  width: 380px;
+  height: 440px;
+  border-radius: 20px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.image-card {
+  background-color: #f1f5f9;
+}
+
+.success-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.text-card {
+  background-color: #f2f7ff; /* Very light blue */
+  padding: 48px 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.success-card-title {
+  color: #3b82f6; /* Blue title */
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.3;
+  margin-bottom: 24px;
+  font-family: 'Inter', sans-serif;
+}
+
+.success-card-desc {
+  color: #1e293b;
+  font-size: 1rem;
+  line-height: 1.7;
+  font-weight: 500;
+  flex-grow: 1;
+}
+
+.success-link {
+  color: #3b82f6;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  font-family: 'Inter', sans-serif;
+}
+
+.success-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .success-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+
+  .success-title {
+    font-size: 2.2rem;
+  }
+  
+  .success-card {
+    width: 300px;
+    height: 380px;
+  }
+  
+  .text-card {
+    padding: 32px 24px;
+  }
+}
